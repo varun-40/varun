@@ -1,0 +1,52 @@
+<html>
+<head>
+<title> REGISTERATION FORM </title>
+<link rel="stylesheet"href="registerstyle.css">
+<head>
+<body>
+<div class="registration">
+<h2> REGISTER HERE </h2>
+<div class="container">
+<form>
+<img class="avatar"src="pic"alt="pic">
+<br>
+<br>
+<label>full name:</label><br>
+<input type="text"name="username" placeholder="Name.."required">
+<br>
+<label>Date Of Birth:</label><br>
+<input type="data"name."DOB" required><br>
+<input type="text"name="username"placeholder="Name.required>
+<br>
+<label>Date Of Birth:</label><br>
+<input type="email"name="mail address"place holder="email"name="email address.required>
+<br>
+<label>Date Of Birth</label><br>
+<input type="date"name."DOB"required><br>
+<br>
+<label>country:</label><br>
+<select name="country">
+<option value="select"disabled selected>-select country-</option>
+<option value="India">INDIA</option>
+<option value="USA">USA</option>
+<option value="canada">CANADA</option>
+<option value="UK">UK</option>
+<option value="ENGLAND">ENGLAND</option>
+</select >
+<br>
+<label>phone Number:</label><br>
+<input type="password"name="user password" placeholder="password'required>
+<br>
+<label>password:</label><br>
+<input type="password name="user password"placeholder="password"required>
+<br>
+<label>confirmpassword:<label><br>
+<input type="password"name="confirm user password"required>
+<br>
+<input type="checkbox"required>Iagree to Terms&Condition<br>
+<input type+"submit"value="REGISTER">
+</form>
+</div>
+</body>
+</html>
+
